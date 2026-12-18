@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jiya Ganwani</title>
+  <meta name="description" content="Jiya Ganwani" />
+
+  <!-- Fonts: Cinzel for headings, Cormorant Garamond for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <header class="nav">
+    <a class="nav__logo" href="#top">demo</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#projects">projects</a>
+      <a href="#about">about me</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+
+      <!-- 1. Plain painting: shown first, and kept as the fallback if WebGL is unavailable -->
+      <div class="hero__layer hero__base" role="img"
+           aria-label="A winged angel in a pale gown hovering above a dark green pond, surrounded by glowing light and translucent ribbons"></div>
+
+      <!-- 2. The same painting drawn by script.js, with water that ripples when you move the cursor.
+              The angel is cut out, so only the water moves. -->
+      <canvas id="water" class="hero__layer hero__water" aria-hidden="true"></canvas>
+
+      <!-- 3. Soft glow around the angel -->
+      <div class="hero__layer hero__glow" aria-hidden="true"></div>
+
+      <!-- 4. Dark gradient so the text stays readable -->
+      <div class="hero__layer hero__shade" aria-hidden="true"></div>
+
+
+      <div class="hero__content">
+        <h1 class="hero__title">Jiya Ganwani</h1>
+        <a class="btn" href="#projects">Enter</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- hero-data.js holds smaller copies of the painting and the angel cut-out for the water effect -->
+  <script src="hero-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
